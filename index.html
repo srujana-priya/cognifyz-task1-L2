@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechNova - Premium Camera & Tech Products</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+          <span class="brand-icon"><i class="bi bi-camera-fill"></i></span>
+          <span class="brand-text">TechNova</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+            <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+            <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+          <div class="nav-actions d-flex gap-2">
+            <a href="#" class="btn btn-icon"><i class="bi bi-search"></i></a>
+            <a href="#" class="btn btn-icon position-relative">
+              <i class="bi bi-cart3"></i>
+              <span class="cart-badge">3</span>
+            </a>
+            <a href="#contact" class="btn btn-gold">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-particles" id="particles"></div>
+      <div class="hero-gradient-orb orb-1"></div>
+      <div class="hero-gradient-orb orb-2"></div>
+      <div class="hero-gradient-orb orb-3"></div>
+      <div class="container">
+        <div class="row align-items-center min-vh-100">
+          <div class="col-lg-6 hero-content">
+            <div class="hero-badge animate-slide-up">
+              <i class="bi bi-stars"></i>
+              <span>Award-Winning Excellence</span>
+            </div>
+            <h1 class="hero-title animate-slide-up delay-1">
+              Capture <span class="text-gold">Brilliance</span><br>
+              With Every Shot
+            </h1>
+            <p class="hero-subtitle animate-slide-up delay-2">
+              Experience the extraordinary with our flagship ProShot X1 camera — where cutting-edge technology meets timeless elegance. Elevate your photography to art.
+            </p>
+            <div class="hero-cta animate-slide-up delay-3">
+              <a href="#products" class="btn btn-gold btn-lg">
+                <i class="bi bi-lightning-fill me-2"></i>Explore Collection
+              </a>
+              <a href="#hero-product" class="btn btn-ghost btn-lg">
+                <i class="bi bi-play-circle me-2"></i>Watch Film
+              </a>
+            </div>
+            <div class="hero-features animate-slide-up delay-4">
+              <div class="hero-feature">
+                <div class="feature-icon"><i class="bi bi-award-fill"></i></div>
+                <span>Red Dot Winner</span>
+              </div>
+              <div class="hero-feature">
+                <div class="feature-icon"><i class="bi bi-shield-check"></i></div>
+                <span>3-Year Warranty</span>
+              </div>
+              <div class="hero-feature">
+                <div class="feature-icon"><i class="bi bi-truck"></i></div>
+                <span>Free Express</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 hero-product-wrapper">
+            <div class="hero-product-frame animate-scale-in">
+              <div class="product-glow"></div>
+              <img src="https://images.pexels.com/photos/1714202/pexels-photo-1714202.jpeg?auto=compress&cs=tinysrgb&w=900" class="hero-product-image" alt="ProShot X1 Camera">
+              <div class="product-specs">
+                <div class="spec-badge spec-1">
+                  <span class="spec-value">61MP</span>
+                  <span class="spec-label">Sensor</span>
+                </div>
+                <div class="spec-badge spec-2">
+                  <span class="spec-value">8K</span>
+                  <span class="spec-label">Video</span>
+                </div>
+                <div class="spec-badge spec-3">
+                  <span class="spec-value">15+</span>
+                  <span class="spec-label">Stops DR</span>
+                </div>
+              </div>
+            </div>
+            <div class="floating-price animate-float">
+              <span class="price-label">Starting at</span>
+              <span class="price-value">$4,999</span>
+            </div>
+          </div>
+        </div>
+        <div class="scroll-indicator animate-bounce">
+          <i class="bi bi-chevron-down"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero Featured Product Details -->
+    <section id="hero-product" class="hero-product-section">
+      <div class="section-divider-top"></div>
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6">
+            <div class="product-gallery">
+              <div class="gallery-main">
+                <img src="https://images.pexels.com/photos/1714202/pexels-photo-1714202.jpeg?auto=compress&cs=tinysrgb&w=800" alt="ProShot X1" class="img-fluid rounded-4">
+              </div>
+              <div class="gallery-thumbs">
+                <div class="thumb active"><img src="https://images.pexels.com/photos/1714202/pexels-photo-1714202.jpeg?auto=compress&cs=tinysrgb&w=200" alt="View 1"></div>
+                <div class="thumb"><img src="https://images.pexels.com/photos/51383/photo-camera-subject-photographer-51383.jpeg?auto=compress&cs=tinysrgb&w=200" alt="View 2"></div>
+                <div class="thumb"><img src="https://images.pexels.com/photos/274974/pexels-photo-274974.jpeg?auto=compress&cs=tinysrgb&w=200" alt="View 3"></div>
+                <div class="thumb"><img src="https://images.pexels.com/photos/1501204/pexels-photo-1501204.jpeg?auto=compress&cs=tinysrgb&w=200" alt="View 4"></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="product-info">
+              <span class="product-tag">FLAGSHIP</span>
+              <h2 class="product-title">ProShot X1 Full-Frame Mirrorless</h2>
+              <div class="product-rating">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>
+                <span class="rating-text">5.0 (284 Reviews)</span>
+              </div>
+              <p class="product-description">
+                The ProShot X1 redefines professional photography with its groundbreaking 61-megapixel full-frame sensor, industry-leading autofocus system, and stunning 8K video capabilities. Crafted for visionaries who demand perfection.
+              </p>
+              <div class="product-highlights">
+                <div class="highlight-item">
+                  <i class="bi bi-cpu-fill"></i>
+                  <div>
+                    <strong>BIONZ XR Processor</strong>
+                    <span>8x faster image processing</span>
+                  </div>
+                </div>
+                <div class="highlight-item">
+                  <i class="bi bi-bullseye"></i>
+                  <div>
+                    <strong>Real-time Eye AF</strong>
+                    <span>Human, animal & bird tracking</span>
+                  </div>
+                </div>
+                <div class="highlight-item">
+                  <i class="bi bi-body-text"></i>
+                  <div>
+                    <strong>In-body Stabilization</strong>
+                    <span>5.5-stop shake reduction</span>
+                  </div>
+                </div>
+              </div>
+              <div class="product-purchase">
+                <div class="price-block">
+                  <span class="current-price">$4,999</span>
+                  <span class="original-price">$5,499</span>
+                  <span class="discount-badge">-9%</span>
+                </div>
+                <div class="action-buttons">
+                  <button class="btn btn-gold btn-lg flex-grow-1">
+                    <i class="bi bi-cart-plus me-2"></i>Add to Cart
+                  </button>
+                  <button class="btn btn-outline-gold btn-lg">
+                    <i class="bi bi-heart"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="trust-badges">
+                <div class="trust-item"><i class="bi bi-patch-check-fill text-gold"></i><span>Verified Seller</span></div>
+                <div class="trust-item"><i class="bi bi-box-seam text-gold"></i><span>Free Shipping</span></div>
+                <div class="trust-item"><i class="bi bi-arrow-repeat text-gold"></i><span>30-Day Returns</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="section-divider-bottom"></div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section id="products" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">COLLECTION</span>
+          <h2 class="section-title">Curated <span class="text-gold">Excellence</span></h2>
+          <p class="section-subtitle">Discover our handpicked selection of premium products combining cutting-edge technology with exceptional design.</p>
+        </div>
+        <div class="products-filter">
+          <button class="filter-btn active" data-filter="all">All Products</button>
+          <button class="filter-btn" data-filter="cameras">Cameras</button>
+          <button class="filter-btn" data-filter="audio">Audio</button>
+          <button class="filter-btn" data-filter="accessories">Accessories</button>
+        </div>
+        <div class="row g-4">
+          <!-- Product 1 - Camera -->
+          <div class="col-12 col-md-6 col-lg-4" data-category="cameras">
+            <div class="product-card">
+              <div class="product-image">
+                <img src="https://images.pexels.com/photos/274974/pexels-photo-274974.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Compact Camera">
+                <div class="product-overlay">
+                  <button class="overlay-btn"><i class="bi bi-eye"></i></button>
+                  <button class="overlay-btn"><i class="bi bi-heart"></i></button>
+                  <button class="overlay-btn"><i class="bi bi-cart-plus"></i></button>
+                </div>
+                <span class="product-badge badge-new">NEW</span>
+              </div>
+              <div class="product-content">
+                <span class="product-category">Compact</span>
+                <h4 class="product-name">PocketPro 100</h4>
+                <div class="product-rating-mini">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <span>(89)</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$899</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Product 2 - Camera -->
+          <div class="col-12 col-md-6 col-lg-4" data-category="cameras">
+            <div class="product-card">
+              <div class="product-image">
+                <img src="https://images.pexels.com/photos/51383/photo-camera-subject-photographer-51383.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Professional Camera">
+                <div class="product-overlay">
+                  <button class="overlay-btn"><i class="bi bi-eye"></i></button>
+                  <button class="overlay-btn"><i class="bi bi-heart"></i></button>
+                  <button class="overlay-btn"><i class="bi bi-cart-plus"></i></button>
+                </div>
+                <span class="product-badge badge-hot">HOT</span>
+              </div>
+              <div class="product-content">
+                <span class="product-category">Professional</span>
+                <h4 class="product-name">ProShot X1 Body Only</h4>
+                <div class="product-rating-mini">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <span>(284)</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$4,999</span>
+                  <span class="old-price">$5,499</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Product 3 - Audio -->
+          <div class="col-12 col-md-6 col-lg-4" data-category="audio">
+            <div class="product-card">
+              <div class="product-image">
+                <img src="https://images.pexels.com/photos/39304/headphones-music-audio-listening.jpg?auto=compress&cs=tinysrgb&w=600" alt="Premium Headphones">
+                <div class="product-overlay">
+                  <button class="overlay-btn"><i class="bi bi-eye"></i></button>
+                  <button class="overlay-btn"><i class="bi bi-heart"></i></button>
+                  <button class="overlay-btn"><i class="bi bi-cart-plus"></i></button>
+                </div>
+                <span class="product-badge badge-sale">-20%</span>
+              </div>
+              <div class="product-content">
+                <span class="product-category">Audio</span>
+                <h4 class="product-name">SoundElite Pro ANC</h4>
+                <div class="product-rating-mini">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                  <span>(156)</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$349</span>
+                  <span class="old-price">$449</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Product 4 - Camera Lens -->
+          <div class="col-12 col-md-6 col-lg-4" data-category="accessories">
+            <div class="product-card">
+              <div class="product-image">
+                <img src="https://images.pexels.com/photos/1501204/pexels-photo-1501204.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Camera Lens">
+                <div class="product-overlay">
+                  <button class="overlay-btn"><i class="bi bi-eye"></i></button>
+                  <button class="overlay-btn"><i class="bi bi-heart"></i></button>
+                  <button class="overlay-btn"><i class="bi bi-cart-plus"></i></button>
+                </div>
+              </div>
+              <div class="product-content">
+                <span class="product-category">Lenses</span>
+                <h4 class="product-name">NoctiLight 50mm f/1.2</h4>
+                <div class="product-rating-mini">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <span>(98)</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$2,299</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Product 5 - Audio -->
+          <div class="col-12 col-md-6 col-lg-4" data-category="audio">
+            <div class="product-card">
+              <div class="product-image">
+                <img src="https://images.pexels.com/photos/1649771/pexels-photo-1649771.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Wireless Earbuds">
+                <div class="product-overlay">
+                  <button class="overlay-btn"><i class="bi bi-eye"></i></button>
+                  <button class="overlay-btn"><i class="bi bi-heart"></i></button>
+                  <button class="overlay-btn"><i class="bi bi-cart-plus"></i></button>
+                </div>
+                <span class="product-badge badge-new">NEW</span>
+              </div>
+              <div class="product-content">
+                <span class="product-category">Audio</span>
+                <h4 class="product-name">AirSound Elite Buds</h4>
+                <div class="product-rating-mini">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                  <span>(203)</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$299</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Product 6 - Accessories -->
+          <div class="col-12 col-md-6 col-lg-4" data-category="accessories">
+            <div class="product-card">
+              <div class="product-image">
+                <img src="https://images.pexels.com/photos/1298601/pexels-photo-1298601.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Camera Stand">
+                <div class="product-overlay">
+                  <button class="overlay-btn"><i class="bi bi-eye"></i></button>
+                  <button class="overlay-btn"><i class="bi bi-heart"></i></button>
+                  <button class="overlay-btn"><i class="bi bi-cart-plus"></i></button>
+                </div>
+              </div>
+              <div class="product-content">
+                <span class="product-category">Tripods</span>
+                <h4 class="product-name">VortexPro Tripod Carbon</h4>
+                <div class="product-rating-mini">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                  <span>(67)</span>
+                </div>
+                <div class="product-price">
+                  <span class="price">$799</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-5">
+          <a href="#" class="btn btn-gold-outline btn-lg">
+            View All Products <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="section-padding bg-dark-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">EXPLORE</span>
+          <h2 class="section-title text-white">Shop by <span class="text-gold">Category</span></h2>
+          <p class="section-subtitle text-white-50">Find exactly what you need in our curated categories.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="category-card">
+              <div class="category-icon">
+                <i class="bi bi-camera-fill"></i>
+              </div>
+              <h5 class="category-name">Cameras</h5>
+              <span class="category-count">45 Products</span>
+              <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="category-card">
+              <div class="category-icon">
+                <i class="bi bi-lens-fill"></i>
+              </div>
+              <h5 class="category-name">Lenses</h5>
+              <span class="category-count">78 Products</span>
+              <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="category-card">
+              <div class="category-icon">
+                <i class="bi bi-headphones"></i>
+              </div>
+              <h5 class="category-name">Audio</h5>
+              <span class="category-count">32 Products</span>
+              <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="category-card">
+              <div class="category-icon">
+                <i class="bi bi-controller"></i>
+              </div>
+              <h5 class="category-name">Gaming</h5>
+              <span class="category-count">56 Products</span>
+              <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="category-card">
+              <div class="category-icon">
+                <i class="bi bi-broadcast"></i>
+              </div>
+              <h5 class="category-name">Drones</h5>
+              <span class="category-count">24 Products</span>
+              <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="category-card">
+              <div class="category-icon">
+                <i class="bi bi-phone-fill"></i>
+              </div>
+              <h5 class="category-name">Smartphones</h5>
+              <span class="category-count">41 Products</span>
+              <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="category-card">
+              <div class="category-icon">
+                <i class="bi bi-smartwatch"></i>
+              </div>
+              <h5 class="category-name">Wearables</h5>
+              <span class="category-count">38 Products</span>
+              <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="category-card">
+              <div class="category-icon">
+                <i class="bi bi-briefcase-fill"></i>
+              </div>
+              <h5 class="category-name">Accessories</h5>
+              <span class="category-count">93 Products</span>
+              <div class="category-arrow"><i class="bi bi-arrow-right"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">OFFERINGS</span>
+          <h2 class="section-title">Premium <span class="text-gold">Services</span></h2>
+          <p class="section-subtitle">We go beyond products to deliver exceptional experiences.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-truck"></i>
+              </div>
+              <h4 class="service-title">Express Delivery</h4>
+              <p class="service-text">Complimentary express shipping on all orders over $100. International delivery within 2-5 days.</p>
+              <a href="#" class="service-link">Learn more <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="service-card featured">
+              <div class="featured-badge">POPULAR</div>
+              <div class="service-icon">
+                <i class="bi bi-shield-check"></i>
+              </div>
+              <h4 class="service-title">Extended Protection</h4>
+              <p class="service-text">Comprehensive 3-year warranty with accidental damage coverage and priority repairs.</p>
+              <a href="#" class="service-link">Learn more <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-headset"></i>
+              </div>
+              <h4 class="service-title">Expert Support</h4>
+              <p class="service-text">24/7 access to certified product specialists via chat, phone, or video consultation.</p>
+              <a href="#" class="service-link">Learn more <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-arrow-repeat"></i>
+              </div>
+              <h4 class="service-title">Easy Returns</h4>
+              <p class="service-text">60-day hassle-free returns with free pickup service and instant refunds.</p>
+              <a href="#" class="service-link">Learn more <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-gift"></i>
+              </div>
+              <h4 class="service-title">Gift Services</h4>
+              <p class="service-text">Premium packaging, personalized messages, and scheduled delivery for special occasions.</p>
+              <a href="#" class="service-link">Learn more <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-tools"></i>
+              </div>
+              <h4 class="service-title">Pro Setup</h4>
+              <p class="service-text">Schedule a professional setup session with our certified experts.</p>
+              <a href="#" class="service-link">Learn more <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="statistics" class="stats-section">
+      <div class="stats-bg-pattern"></div>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-6 col-lg-3">
+            <div class="stat-item">
+              <div class="stat-icon"><i class="bi bi-people-fill"></i></div>
+              <div class="stat-number">
+                <span class="counter" data-target="50000">0</span><span class="stat-suffix">+</span>
+              </div>
+              <div class="stat-label">Happy Customers</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-item">
+              <div class="stat-icon"><i class="bi bi-cube-fill"></i></div>
+              <div class="stat-number">
+                <span class="counter" data-target="125000">0</span><span class="stat-suffix">+</span>
+              </div>
+              <div class="stat-label">Products Sold</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-item">
+              <div class="stat-icon"><i class="bi bi-star-fill"></i></div>
+              <div class="stat-number">
+                <span class="counter" data-target="48500">0</span><span class="stat-suffix">+</span>
+              </div>
+              <div class="stat-label">Five-Star Reviews</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-item">
+              <div class="stat-icon"><i class="bi bi-globe"></i></div>
+              <div class="stat-number">
+                <span class="counter" data-target="45">0</span>
+              </div>
+              <div class="stat-label">Countries Served</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">THE TEAM</span>
+          <h2 class="section-title">Meet the <span class="text-gold">Visionaries</span></h2>
+          <p class="section-subtitle">Award-winning professionals driving innovation and excellence.</p>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="team-card">
+              <div class="team-image">
+                <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=400" alt="John Smith">
+                <div class="team-social">
+                  <a href="#"><i class="bi bi-linkedin"></i></a>
+                  <a href="#"><i class="bi bi-twitter-x"></i></a>
+                </div>
+              </div>
+              <div class="team-info">
+                <h5 class="team-name">Alexander Wright</h5>
+                <span class="team-role">CEO & Founder</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="team-card">
+              <div class="team-image">
+                <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Sarah Johnson">
+                <div class="team-social">
+                  <a href="#"><i class="bi bi-linkedin"></i></a>
+                  <a href="#"><i class="bi bi-twitter-x"></i></a>
+                </div>
+              </div>
+              <div class="team-info">
+                <h5 class="team-name">Victoria Chen</h5>
+                <span class="team-role">Chief Technology Officer</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="team-card">
+              <div class="team-image">
+                <img src="https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Michael Chen">
+                <div class="team-social">
+                  <a href="#"><i class="bi bi-linkedin"></i></a>
+                  <a href="#"><i class="bi bi-twitter-x"></i></a>
+                </div>
+              </div>
+              <div class="team-info">
+                <h5 class="team-name">Marcus Rodriguez</h5>
+                <span class="team-role">Head of Design</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="team-card">
+              <div class="team-image">
+                <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Emily Davis">
+                <div class="team-social">
+                  <a href="#"><i class="bi bi-linkedin"></i></a>
+                  <a href="#"><i class="bi bi-twitter-x"></i></a>
+                </div>
+              </div>
+              <div class="team-info">
+                <h5 class="team-name">Sophia Bennett</h5>
+                <span class="team-role">Marketing Director</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section-padding bg-dark-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">TESTIMONIALS</span>
+          <h2 class="section-title text-white">Voices of <span class="text-gold">Excellence</span></h2>
+          <p class="section-subtitle text-white-50">Real stories from our extraordinary customers.</p>
+        </div>
+        <div class="testimonials-grid">
+          <div class="row g-4">
+            <div class="col-12 col-md-6">
+              <div class="testimonial-card">
+                <div class="testimonial-quote"><i class="bi bi-quote"></i></div>
+                <p class="testimonial-text">"The ProShot X1 completely transformed my photography. The image quality is simply unmatched. TechNova's support team is world-class."</p>
+                <div class="testimonial-author">
+                  <img src="https://images.pexels.com/photos/1036623/pexels-photo-1036623.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Customer">
+                  <div>
+                    <h6>Amanda Torres</h6>
+                    <span>Professional Photographer</span>
+                  </div>
+                  <div class="testimonial-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="testimonial-card">
+                <div class="testimonial-quote"><i class="bi bi-quote"></i></div>
+                <p class="testimonial-text">"Outstanding quality and service. The delivery was flawless, and the product exceeded all my expectations. This is what premium should feel like."</p>
+                <div class="testimonial-author">
+                  <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Customer">
+                  <div>
+                    <h6>David Williams</h6>
+                    <span>Creative Director, Studio X</span>
+                  </div>
+                  <div class="testimonial-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-12 col-lg-5">
+            <div class="contact-info-wrapper">
+              <span class="section-tag">GET IN TOUCH</span>
+              <h2 class="section-title">Let's Create <span class="text-gold">Together</span></h2>
+              <p class="contact-intro">Have questions about our products or services? Our team of experts is ready to assist you.</p>
+              <div class="contact-methods">
+                <div class="contact-method">
+                  <div class="method-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                  <div class="method-info">
+                    <h6>Visit Our Flagship</h6>
+                    <p>123 Innovation Drive, Tech Valley, CA 94025</p>
+                  </div>
+                </div>
+                <div class="contact-method">
+                  <div class="method-icon"><i class="bi bi-telephone-fill"></i></div>
+                  <div class="method-info">
+                    <h6>Call Us</h6>
+                    <p>+1 (555) 123-4567</p>
+                  </div>
+                </div>
+                <div class="contact-method">
+                  <div class="method-icon"><i class="bi bi-envelope-fill"></i></div>
+                  <div class="method-info">
+                    <h6>Email Us</h6>
+                    <p>hello@technova.com</p>
+                  </div>
+                </div>
+              </div>
+              <div class="contact-social">
+                <a href="#" class="social-btn"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="social-btn"><i class="bi bi-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-7">
+            <div class="contact-form-wrapper">
+              <form id="contactForm">
+                <div class="row g-3">
+                  <div class="col-12 col-md-6">
+                    <label class="form-label">First Name</label>
+                    <input type="text" class="form-control" placeholder="John" required>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label class="form-label">Last Name</label>
+                    <input type="text" class="form-control" placeholder="Smith" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Email Address</label>
+                    <input type="email" class="form-control" placeholder="john@example.com" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Subject</label>
+                    <select class="form-select" required>
+                      <option value="" selected disabled>Select a topic</option>
+                      <option value="sales">Sales Inquiry</option>
+                      <option value="support">Product Support</option>
+                      <option value="partnership">Partnership</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Your Message</label>
+                    <textarea class="form-control" rows="4" placeholder="How can we help you?" required></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-gold btn-lg w-100">
+                      Send Message <i class="bi bi-send ms-2"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+      <div class="footer-top">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-12 col-lg-4">
+              <a class="footer-brand" href="#">
+                <span class="brand-icon"><i class="bi bi-camera-fill"></i></span>
+                <span class="brand-text">TechNova</span>
+              </a>
+              <p class="footer-tagline">Crafting extraordinary experiences through exceptional technology and timeless design.</p>
+              <div class="footer-newsletter">
+                <h6>Subscribe to our newsletter</h6>
+                <div class="newsletter-form">
+                  <input type="email" placeholder="Enter your email">
+                  <button><i class="bi bi-arrow-right"></i></button>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <h6 class="footer-title">Shop</h6>
+              <ul class="footer-links">
+                <li><a href="#">Cameras</a></li>
+                <li><a href="#">Lenses</a></li>
+                <li><a href="#">Audio</a></li>
+                <li><a href="#">Accessories</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <h6 class="footer-title">Support</h6>
+              <ul class="footer-links">
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Warranty</a></li>
+                <li><a href="#">Returns</a></li>
+                <li><a href="#">Contact</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <h6 class="footer-title">Company</h6>
+              <ul class="footer-links">
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Press</a></li>
+                <li><a href="#">Blog</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <h6 class="footer-title">Follow Us</h6>
+              <div class="footer-social">
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-twitter-x"></i></a>
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-6">
+              <p>&copy; 2024 TechNova. All rights reserved.</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+              <a href="#">Privacy Policy</a>
+              <span class="mx-2">|</span>
+              <a href="#">Terms of Service</a>
+              <span class="mx-2">|</span>
+              <a href="#">Cookie Policy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
